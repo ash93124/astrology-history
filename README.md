@@ -1,15 +1,11 @@
-# Astrology History independent website v0.1
+# Celestial Grove v0.2 — complete replacement package
 
-Upload wrangler.jsonc and the public folder to the root of the astrology-history repository. Keep the public folder intact. Do not upload the ZIP itself or nest these files inside an extra parent folder.
+Public branding is Celestial Grove. Keep the existing GitHub repository and Cloudflare Worker named astrology-history; wrangler.jsonc preserves that deployment name.
 
-Cloudflare Workers Builds settings:
-- Root directory: repository root
-- Build command: leave empty
-- Deploy command: npx wrangler deploy
-- Worker name: astrology-history
+Upload the CONTENTS of this ZIP to that repository root, preserving public/. Replace the corresponding existing files. Do not upload the ZIP itself. Build command empty; deploy command npx wrangler deploy; root repository root. A commit to a connected repository can trigger automatic deployment. No deployment performed here.
 
-Committing to the connected repository can trigger automatic deployment. These files are prepared for your separate astrology-history project, not the existing Unbound site. No deployment has been performed by the assistant.
+Includes redesigned homepage, preserved 57-record searchable archive, five astronomy stations, four grade-level exit prompts per station, start/pause/reset timer, explicit device saving, in-tab draft retention, copying with fallback guidance, clear controls and print styling. Core investigation steps are shared across grades; exit prompts vary. External resources need internet. Timer resets when station changes. No student accounts, backend submission, tracking or grading. Shared-device users should clear saved responses.
 
-57 resource cards are rendered in HTML, with browser-side text/category search, reset, result count, empty state and per-record verification/rights notes. JSON metadata is included for download. No external fonts, image licenses, API keys or runtime dependencies. Research leads remain labelled; no new historical verification is implied.
+Not yet included: a working historical timeline, detailed planet profile database, original physics simulation, generated PDFs or fully differentiated 20 station lesson sets. Print uses browser print-to-PDF. Historical verification notes and research leads remain unchanged. Astronomy source destinations are NASA and PhET; external UI and links need ongoing checks.
 
-Cloudflare configuration follows https://developers.cloudflare.com/workers/static-assets/ . Actual Wrangler deployment was not run. Static structure and JavaScript syntax were checked locally; full browser testing and hosting verification remain outstanding.
+Validated JSON, 57 archive cards, five stations with four prompts, JavaScript syntax and ZIP integrity. Full browser and actual Cloudflare deployment testing remain outstanding. Review before replacing your deployed site. Nine public/config/documentation files, below 100 per batch.

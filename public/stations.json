@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Gravity & Orbit Sandbox",
+    "url": "https://phet.colorado.edu/en/simulations/my-solar-system",
+    "tool": "PhET My Solar System",
+    "digital": [
+      "Observe one orbit and sketch its path.",
+      "Change only the starting speed; compare the new path with your first sketch.",
+      "Reset, change the central mass, and describe the change in motion."
+    ],
+    "physical": [
+      "Draw a planet\u2019s sideways velocity arrow and an inward gravitational-force arrow.",
+      "Use a traced circle as a path model; explain that a hoop is not what holds real planets in orbit.",
+      "Compare one circular and one elliptical sketch."
+    ],
+    "note": "Changing mass changes acceleration immediately; velocity evolves over time. A stable orbit depends on both position and velocity.",
+    "prompts": [
+      "Draw an orbit and tell an adult what pulls the planet inward.",
+      "Explain how changing one variable changed the path.",
+      "Compare orbital speed and gravitational pull; explain why a new orbit may be elliptical.",
+      "Use v = \u221a(GM/r) to compare circular-orbit speeds at fixed radius when central mass doubles. State the assumptions."
+    ]
+  },
+  {
+    "title": "True Scale & Distance Walk",
+    "url": "https://science.nasa.gov/solar-system/",
+    "tool": "NASA Solar System",
+    "digital": [
+      "Look up the planets in order and compare their orbital distances.",
+      "Use 1 astronomical unit (AU) = 1 metre in your distance model. Earth is at 1 m and Neptune about 30 m.",
+      "Label that the planet pictures or markers are enlarged: this activity uses a distance scale, not a shared size scale."
+    ],
+    "physical": [
+      "Mark a safe 30 m route, or reduce every distance by the same factor.",
+      "Place approximate AU markers: Mercury 0.39, Venus 0.72, Earth 1, Mars 1.52, Jupiter 5.20, Saturn 9.58, Uranus 19.2, Neptune 30.1.",
+      "Offer a seated tabletop or paper-strip version using the same ratios."
+    ],
+    "note": "These are rounded mean orbital distances, not current separations. Sun-to-Neptune light time is about 4.2 hours; Earth-to-Neptune time varies.",
+    "prompts": [
+      "Name the closest and farthest planets in this model.",
+      "Which adjacent planet markers have the largest gap?",
+      "Estimate Sun-to-Neptune light time using 8.3 minutes per AU.",
+      "Explain why a 24 cm diameter model Sun would place Neptune roughly 780 m away at the same scale."
+    ]
+  },
+  {
+    "title": "Mission Control & Spacecraft Detective",
+    "url": "https://eyes.nasa.gov/apps/solar-system/",
+    "tool": "NASA Eyes on the Solar System",
+    "digital": [
+      "Choose a spacecraft in the viewer and find its official mission page.",
+      "Record its target and launch year; check its current mission status rather than assuming it is active.",
+      "Identify an instrument and what it measures. Record the source URL and observation date."
+    ],
+    "physical": [
+      "Create a mission log with target, launch year, instrument and one sourced finding.",
+      "Add an Earth distance only if the tool displays it; include units and timestamp. Otherwise write not available.",
+      "Explain how a measurement becomes evidence about a world."
+    ],
+    "note": "Spacecraft status and Earth distance change. A visualization is a model based on mission data, not a live camera feed.",
+    "prompts": [
+      "Draw the world and one spacecraft tool.",
+      "Name one instrument and the information it collects.",
+      "Connect one finding to a measurement and cite the mission source.",
+      "Discuss a mission constraint and explain how it affects the instrument or trajectory design."
+    ]
+  },
+  {
+    "title": "Planetary Travel Agency",
+    "url": "https://science.nasa.gov/solar-system/",
+    "tool": "NASA world guides",
+    "digital": [
+      "Choose a planet or major moon and read its official overview.",
+      "Record one environmental condition and one observed feature.",
+      "Separate measured facts from imaginative travel details."
+    ],
+    "physical": [
+      "Make a postcard or brochure with a destination clue.",
+      "For a rocky or icy world, propose life-support needs; for a giant planet, use a flyby or atmospheric-probe concept rather than a solid-surface landing.",
+      "Trade clues and identify the destination using evidence."
+    ],
+    "note": "This is a creative model, not a claim that these destinations are safe or accessible for human travel.",
+    "prompts": [
+      "Draw a feature and name your world.",
+      "Name two survival needs and explain them.",
+      "Compare atmosphere, temperature and gravity with Earth.",
+      "Compare three candidate worlds using energy, solvent and chemistry criteria without treating habitability as proof of life."
+    ]
+  },
+  {
+    "title": "Moon Phases & Eclipse Modeler",
+    "url": "https://science.nasa.gov/moon/moon-phases/",
+    "tool": "NASA Moon phases guide",
+    "digital": [
+      "Compare new, quarter and full Moon views in the guide.",
+      "Identify which half of the Moon is illuminated by the Sun.",
+      "Contrast changing views of that lit half with an eclipse, when one body casts a shadow on another."
+    ],
+    "physical": [
+      "Use a flashlight and a white ball on a blunt handle, with adult help for younger learners. Keep the light away from eyes.",
+      "Treat your head as Earth and hold the ball outward. Rotate slowly to compare views of the lit half; raise the ball slightly at full Moon so your head does not eclipse it.",
+      "Then deliberately align the bodies to model an eclipse. This is an indoor lamp activity; never look at the Sun."
+    ],
+    "note": "Ordinary phases are not caused by Earth\u2019s shadow. Orbital tilt explains why eclipses do not happen every month.",
+    "prompts": [
+      "Does the Moon produce its own visible light?",
+      "Explain the difference between a full Moon and a lunar eclipse.",
+      "Explain why eclipses require alignment near an orbital node.",
+      "Compare synodic and sidereal periods, then explain total versus annular eclipse geometry."
+    ]
+  }
+]
